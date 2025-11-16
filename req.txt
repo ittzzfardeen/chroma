@@ -1,0 +1,8 @@
+langchain-pinecone
+langchain-chroma
+ipykernel
+langchain
+langchain_community
+langchain_huggingface
+sentence_transformers
+pypdf
